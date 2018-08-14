@@ -1,6 +1,7 @@
 ## Palette
 
-![swatches](https://raw.githubusercontent.com/fenetikm/falcon/master/support/swatches.png)
+![swatches for vim](https://raw.githubusercontent.com/fenetikm/falcon/feature/more_colours/support/swatches_vim.png)
+![swatches for terminal](https://raw.githubusercontent.com/fenetikm/falcon/feature/more_colours/support/swatches_terminal.png)
 
 ## List of terminal colours by name
 
