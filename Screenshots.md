@@ -1,5 +1,7 @@
 ## Screenshots
 
+**NOTE!** These are from version 1.0 - version 2.0 images coming soon!
+
 ### PHP
 
 ![php snapshot](https://raw.githubusercontent.com/fenetikm/falcon/master/support/snaps/php.png)
