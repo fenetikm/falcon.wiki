@@ -1,0 +1,21 @@
+## Troubleshooting
+
+* **The colours look a bit off, especially inside of Neovim when also inside of tmux**
+
+  Have you got `truecolor` support working? Have you `set termguicolors` ? See the [Neovim FAQ](https://github.com/neovim/neovim/wiki/FAQ) for starters.
+
+* **In NeoVim, the background colour of the active window is lighter that the inactive window**
+
+  The active window will take its colour from the terminal which is meant to be *darker* than the inactive window - check that your terminal colour is the Falcon background colour e.g. load the iTerm2 colours that are included.
+
+* **Can you please support `insert name of other editing program`**
+
+  This project is predominantly based around Vim / Neovim support followed secondarily by terminal support and then lastly by terminal tools. Although I am not opposed to other editors (well, only vehemently!) MRs are welcome :)
+
+* **Can you please support `insert name of terminal program`**
+
+  Possibly - most of the additional support I have been adding in is for tools that I have discovered and I continue to use. Please let me know!
+
+* **The background colours are messing up with the `ap/vim-css-color` plugin when I have a split or two**
+
+  I also got that problem so I switched to [colorizer](https://github.com/lilydjwg/colorizer) which seems to work fine and dandy.
