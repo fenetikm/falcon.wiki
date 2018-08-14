@@ -2,10 +2,15 @@
 
 Because 16 colours just isn't enough.
 
+### Vim colours
+
 ![swatches for vim](https://raw.githubusercontent.com/fenetikm/falcon/feature/more_colours/support/swatches_vim.png)
+
+### Terminal colours
+
 ![swatches for terminal](https://raw.githubusercontent.com/fenetikm/falcon/feature/more_colours/support/swatches_terminal.png)
 
-(Open these images in a new tab for the finer details)
+(If the images look blurry, right click and open in a new tab)
 
 ## List of terminal colours by name
 
