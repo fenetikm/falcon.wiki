@@ -1,7 +1,11 @@
 ## Palette
 
+Because 16 colours just isn't enough.
+
 ![swatches for vim](https://raw.githubusercontent.com/fenetikm/falcon/feature/more_colours/support/swatches_vim.png)
 ![swatches for terminal](https://raw.githubusercontent.com/fenetikm/falcon/feature/more_colours/support/swatches_terminal.png)
+
+(Open these images in a new tab for the finer details)
 
 ## List of terminal colours by name
 
