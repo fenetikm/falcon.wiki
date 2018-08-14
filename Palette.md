@@ -14,7 +14,7 @@ Because 16 colours just isn't enough.
 
 ## Similar default terminal colours
 
-**NOTE**: The refers to the v1.0 palette - v2.0 specifics coming soon!
+**NOTE**: This refers to the v1.0 palette - v2.0 specifics coming soon!
 
 Sometimes you want to use a colour from the main Falcon palette in the terminal. Sadly that isn't always easy and so what **_is_** easy, is to use a close match from the ANSI 256 palette.
 
