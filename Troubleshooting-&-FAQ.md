@@ -19,3 +19,9 @@
 * **The background colours are messing up with the `ap/vim-css-color` plugin when I have a split or two**
 
   I also got that problem so I switched to [colorizer](https://github.com/lilydjwg/colorizer) which seems to work fine and dandy.
+
+## FAQ
+
+* **I note that the blue (4) colour in the terminal has been replaced with purple and the bright blue (12) is that gray blue colour... is that on purpose?**
+
+  Yes.
