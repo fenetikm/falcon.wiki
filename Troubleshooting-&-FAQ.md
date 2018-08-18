@@ -26,6 +26,6 @@
 
   Yes.
 
-* **I note that wherever possible you write `colour` with a `u` even though just about all program spell it color**
+* **I note that wherever possible you write `colour` with a `u` even though just about all programs that your colur scheme interact with spell it `color`**
 
   I am willing to die on this trivial hill.
