@@ -57,7 +57,6 @@ There are also a couple of additional options, `g:falcon_background` and `g:falc
 If you are running Neovim inside of Tmux using the provided `.tmux.conf` _and_ you have the following in your `.vimrc`:
 
 ```viml
-let g:lightline.colorscheme='falcon'
 let g:falcon_background = 0
 let g:falcon_inactive = 1
 colorscheme falcon
