@@ -52,6 +52,20 @@ let g:airline_theme = 'falcon'
 
 (Thanks to [boweevil](https://github.com/boweevil) for adding this in!)
 
+There are also a couple of additional options, `g:falcon_background` and `g:falcon_inactive` which control whether to set the background colour (default is `true`) and whether to enable the inactive styling that is in NeoVim (default is `false`) respectively.
+
+If you are running Neovim inside of Tmux using the provided `.tmux.conf` _and_ you have the following in your `.vimrc`:
+
+```viml
+let g:lightline.colorscheme='falcon'
+
+let g:falcon_background = 0
+let g:falcon_inactive = 1
+colorscheme falcon
+```
+
+Then you will get only one active window with the dark background whether that is inside of NeoVim or a Tmux split or a combination. This can be very useful if you have multiple splits and commonly wonder where you are typing! *Note* that you must have all settings in your `.vimrc` before the call to `colorscheme falcon`.
+
 ### iTerm2<a name="iterm2"></a>
 
 To use in iTerm2 go to: `Preferences > Profiles > (Profile Name in left pane) > Colors > Color Presets... > Import... ` and then select the `falcon.itermcolors` file in the `iterm2` directory.
