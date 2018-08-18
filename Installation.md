@@ -58,7 +58,6 @@ If you are running Neovim inside of Tmux using the provided `.tmux.conf` _and_ y
 
 ```viml
 let g:lightline.colorscheme='falcon'
-
 let g:falcon_background = 0
 let g:falcon_inactive = 1
 colorscheme falcon
