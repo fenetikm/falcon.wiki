@@ -25,3 +25,7 @@
 * **I note that the blue (4) colour in the terminal has been replaced with purple and the bright blue (12) is that gray blue colour... is that on purpose?**
 
   Yes.
+
+* **I note that you wherever possible you write colour with a u even though just about all program spell it color**
+
+  I am willing to die on this trivial hill.
