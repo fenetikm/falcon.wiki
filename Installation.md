@@ -68,6 +68,10 @@ Then you will get only one active window with the dark background whether that i
 
 To use in iTerm2 go to: `Preferences > Profiles > (Profile Name in left pane) > Colors > Color Presets... > Import... ` and then select the `falcon.itermcolors` file in the `iterm2` directory.
 
+### Mintty
+
+For use in Mintty, an example `.minttyrc` file has been included in the `mintty` directory.
+
 ### Kitty<a name="kitty"></a>
 
 [kitty project home page](https://github.com/kovidgoyal/kitty)
