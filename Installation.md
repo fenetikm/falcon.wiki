@@ -52,6 +52,8 @@ let g:airline_theme = 'falcon'
 
 (Thanks to [boweevil](https://github.com/boweevil) for adding this in!)
 
+#### Background Colour and Inactive/Active Support
+
 There are also a couple of additional options, `g:falcon_background` and `g:falcon_inactive` which control whether to set the background colour (default is `true`) and whether to enable the inactive styling that is in NeoVim (default is `false`) respectively.
 
 If you are running Neovim inside of Tmux using the provided `.tmux.conf` _and_ you have the following in your `.vimrc`:
