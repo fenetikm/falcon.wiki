@@ -8,6 +8,7 @@
     * fzf
     * lightline
     * nerdtree
+    * sneak
     * startify
     * tagbar
     * ultisnips
