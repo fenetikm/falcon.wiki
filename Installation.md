@@ -95,7 +95,7 @@ To use in alacritty, put the color configuration from `alacritty.yml` into your 
 A tmux configuration file is included in the `tmux` directory. It depends on the colours in your terminal being set to the Falcon colour scheme (e.g. iTerm2, Kitty or alacritty). To include into your tmux setup put something like the following in your `.tmux.conf`:
 
 ```
-source-file /path/to/falcon/tmux/falcon.conf
+source-file /path/to/falcon/tmux/falcon.tmux.conf
 ```
 
 Obviously this is an opinionated tmux layout but copy pasta as you see fit.
