@@ -190,3 +190,7 @@ import /Users/me/Documents/falcon/timewarrior/falcon.theme
 ### Alfred <a name="alfredc"></a>
 
 To give your alfred search bar a coat of Falcon paint, open up the Alfred Preferences pane and then double click on the `falcon.alfredappearance` file in the `alfred` directory.
+
+### Wallpapers
+
+Go the whole hog with a Falcon inspired [wallpaper](https://github.com/fenetikm/falcon/wiki/Extras#wallpapers).
