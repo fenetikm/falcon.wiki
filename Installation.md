@@ -191,6 +191,10 @@ import /Users/me/Documents/falcon/timewarrior/falcon.theme
 
 To give your alfred search bar a coat of Falcon paint, open up the Alfred Preferences pane and then double click on the `falcon.alfredappearance` file in the `alfred` directory.
 
+### Slack <a name="slack"></a>
+
+Copy and paste the values in `slack/slack.txt` into the slack sidebar preferences pane ftw.
+
 ### Wallpapers
 
 Go the whole hog with a Falcon inspired [wallpaper](https://github.com/fenetikm/falcon/wiki/Extras#wallpapers).

@@ -51,3 +51,4 @@
   * [PrismJS](#prismjs)
   * [Taskwarrior](#taskwarrior) and Timewarrior
   * [Alfred](#alfredc)
+  * [Slack](#slack)
