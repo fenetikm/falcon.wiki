@@ -76,6 +76,12 @@
 
 ![alfred snapshot](https://raw.githubusercontent.com/fenetikm/falcon/master/support/alfred.jpg)
 
+### Alfred Alternate
+
+This alternate is handy if you have other falcon themed items underneath.
+
+![alfred_alternate snapshot](https://raw.githubusercontent.com/fenetikm/falcon/master/support/alfred_alternate.jpg)
+
 Screenshots taken on macOS running kitty and Neovim (where applicable). Font is FiraCode with ligatures enabled.
 
 **Note:** Some syntax colour highlighting choices will depend on which syntax highlighting plugins you use.
