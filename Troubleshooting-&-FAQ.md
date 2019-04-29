@@ -20,6 +20,10 @@
 
   I also got that problem so I switched to [colorizer](https://github.com/lilydjwg/colorizer) which seems to work fine and dandy.
 
+* **Comments have a background colour and look off**
+
+  This is most likely to italics not working correctly in NeoVim/Vim. See [this issue](https://github.com/fenetikm/falcon/issues/28) for some clues and things to try.
+
 ## FAQ
 
 * **I note that the blue (4) colour in the terminal has been replaced with purple and the bright blue (12) is that gray blue colour... is that on purpose?**
