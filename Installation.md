@@ -100,6 +100,8 @@ source-file /path/to/falcon/tmux/falcon.tmux.conf
 
 Obviously this is an opinionated tmux layout but copy pasta as you see fit.
 
+Note: The `.conf` file is for tmux 2.9 and above. There is a `.pre-2.9` file for older versions of tmux.
+
 ### exa<a name="exa"></a>
 
 [exa home page](https://the.exa.website/)
