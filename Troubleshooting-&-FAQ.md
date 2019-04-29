@@ -22,7 +22,7 @@
 
 * **Comments have a background colour and look off**
 
-  This is most likely to italics not working correctly in NeoVim/Vim. See [this issue](https://github.com/fenetikm/falcon/issues/28) for some clues and things to try.
+  This is most likely due to italics not working correctly in NeoVim/Vim. See [this issue](https://github.com/fenetikm/falcon/issues/28) for some clues and things to try.
 
 ## FAQ
 
