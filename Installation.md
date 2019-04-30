@@ -197,6 +197,14 @@ To give your alfred search bar a coat of Falcon paint, open up the Alfred Prefer
 
 Copy and paste the values in `slack/slack.txt` into the slack sidebar preferences pane ftw.
 
+### ZSH <a name="zsh"></a>
+
+Man pages via less look a bit bland - but no fear, add the following into your `.zshrc` to sort this out:
+
+```bash
+source /path/to/falcon/zsh/falcon.zsh
+```
+
 ### Wallpapers
 
 Go the whole hog with a Falcon inspired [wallpaper](https://github.com/fenetikm/falcon/wiki/Extras#wallpapers).
