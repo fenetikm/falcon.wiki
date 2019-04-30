@@ -35,20 +35,23 @@
     * Sshconfig
     * Tmux
     * Twig
+    * VBScript
     * VimL
     * Yaml
     * XML
     * Zsh
   * Terminal emulator (Neovim)
 * Terminals:
-  * [iTerm2](#iterm2)
-  * [Kitty](#kitty)
-  * [alacritty](#alacritty)
+  * iTerm2
+  * Kitty
+  * alacritty
+  * Gnome
 * Tools:
-  * [Tmux](#tmux)
-  * [exa](#exa)
-  * [git](#git)
-  * [PrismJS](#prismjs)
-  * [Taskwarrior](#taskwarrior) and Timewarrior
-  * [Alfred](#alfredc)
-  * [Slack](#slack)
+  * Alfred
+  * exa
+  * git
+  * PrismJS
+  * Slack
+  * Taskwarrior and Timewarrior
+  * Tmux
+  * ZSH
