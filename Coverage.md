@@ -6,6 +6,7 @@
     * Ale
     * fugitive
     * fzf
+    * Goyo
     * lightline
     * nerdtree
     * sneak
