@@ -78,9 +78,12 @@ For use in Mintty, an example `.minttyrc` file has been included in the `mintty`
 
 [kitty project home page](https://github.com/kovidgoyal/kitty)
 
-To use in kitty, copy and paste the values in the `kitty/kitty.conf` file into the bottom of your `kitty.conf` file (usually in `~/Library/Preferences/kitty/kitty.conf`).
+In the latest version of kitty, simply add the following to the end of you conf file (usually in `~/.config/kitty/kitty.conf`):
 
-_Protip_: if you are on macOS and using an external monitor, you may like my fork of [kitty](https://github.com/fenetikm/kitty) which alters the font rendering to beef it up a tad.
+```
+include /path/to/falcon/kitty/kitty.falcon.conf
+```
+In older versions of kitty copy and paste the values in the `kitty/kitty.falcon.conf` file into the bottom of your `kitty.conf` file (usually in `~/.config/kitty/kitty.conf`).
 
 ### alacritty<a name="alacritty"></a>
 
