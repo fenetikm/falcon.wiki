@@ -8,22 +8,27 @@
     * fzf
     * Goyo
     * lightline
-    * nerdtree
+    * NERDTree
     * sneak
     * startify
     * tagbar
-    * ultisnips
+    * Ultisnips
     * vim-gitgutter
+    * vim-highlightedyank
     * vim-signature
+    * vimagit
     * vimwiki
+    * Vista
   * Tweaked syntax highlighting:
     * C/C++
     * CSS
+    * Elm
     * Gitconfig
     * Go
     * GraphQL
     * Vim help
     * HTML
+    * Java
     * Javascript
     * JSON
     * Jsx
@@ -31,8 +36,10 @@
     * Markdown
     * PHP
     * Python
+    * Rst
     * Ruby
     * Shell script
+    * SQL
     * Sshconfig
     * Tmux
     * Twig
