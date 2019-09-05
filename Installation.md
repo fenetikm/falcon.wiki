@@ -78,7 +78,7 @@ For use in Mintty, an example `.minttyrc` file has been included in the `mintty`
 
 [kitty project home page](https://github.com/kovidgoyal/kitty)
 
-In the latest version of kitty, simply add the following to the end of you conf file (usually in `~/.config/kitty/kitty.conf`):
+In the latest version of kitty, simply add the following to the end of your .conf file (usually in `~/.config/kitty/kitty.conf`):
 
 ```
 include /path/to/falcon/kitty/kitty.falcon.conf
