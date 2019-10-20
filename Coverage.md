@@ -4,26 +4,31 @@
   * Plugins:
     * airline
     * Ale
+    * Clever F
     * fugitive
     * fzf
     * Goyo
+    * Indent
     * lightline
     * NERDTree
+    * Plug
     * sneak
     * startify
     * tagbar
     * Ultisnips
+    * Vdebug
     * vim-gitgutter
     * vim-highlightedyank
     * vim-signature
     * vimagit
+    * vimux
     * vimwiki
     * Vista
   * Tweaked syntax highlighting:
     * C/C++
     * CSS
     * Elm
-    * Gitconfig
+    * Git
     * Go
     * GraphQL
     * Vim help
