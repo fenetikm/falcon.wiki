@@ -2,28 +2,34 @@
 
 * Vim / Neovim
   * Plugins:
-    * airline
     * Ale
     * Clever F
-    * fugitive
-    * fzf
     * Goyo
     * Indent
-    * lightline
     * NERDTree
     * Plug
+    * Telescope
+    * Ultisnips
+    * Vdebug
+    * Vista
+    * airline
+    * dashboard-nvim
+    * fugitive
+    * fzf
+    * gitsigns
+    * indent blankline
+    * lightline
+    * nvim-notify
+    * nvim-tree
     * sneak
     * startify
     * tagbar
-    * Ultisnips
-    * Vdebug
     * vim-gitgutter
     * vim-highlightedyank
     * vim-signature
     * vimagit
     * vimux
     * vimwiki
-    * Vista
   * Tweaked syntax highlighting:
     * C/C++
     * CSS
@@ -47,6 +53,7 @@
     * SQL
     * Sshconfig
     * Tmux
+    * Treesitter
     * Twig
     * VBScript
     * VimL
@@ -55,11 +62,14 @@
     * Zsh
   * Terminal emulator (Neovim)
 * Terminals:
-  * iTerm2
-  * Kitty
-  * alacritty
   * Gnome
-* Tools:
+  * Kitty
+  * Windows
+  * alacritty
+  * iTerm2
+  * macOS terminal
+  * mintty
+* Tools / Other:
   * Alfred
   * exa
   * git
